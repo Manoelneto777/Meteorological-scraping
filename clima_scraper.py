@@ -1,7 +1,3 @@
-"""
-Automação de Coleta Meteorológica
-"""
-
 import os
 import time
 import logging
